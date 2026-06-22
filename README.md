@@ -10,7 +10,7 @@
 
 | Documento | Contenido |
 |-----------|----------|
-| **[ INICIO.md](INICIO.md)** | **👈 Comienza aquí** - Guía rápida, cómo ejecutar, requisitos |
+| **[ INICIO.md](INICIO.md)** | ** Comienza aquí** - Guía rápida, cómo ejecutar, requisitos |
 | **[ DOCUMENTACION_ETL.md](DOCUMENTACION_ETL.md)** | Detalles técnicos del proceso de limpieza y transformación |
 | **[ Dashboard](pbix/dashboard_v1.pbix)** | Archivo interactivo en Power BI (requiere Power BI Desktop) |
 
