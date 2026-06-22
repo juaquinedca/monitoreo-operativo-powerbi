@@ -6,17 +6,17 @@
 
 ---
 
-## 🎯 ¿Qué encontrarás aquí?
+##  ¿Qué encontrarás aquí?
 
 | Documento | Contenido |
 |-----------|----------|
-| **[📌 INICIO.md](INICIO.md)** | **👈 Comienza aquí** - Guía rápida, cómo ejecutar, requisitos |
-| **[🔧 DOCUMENTACION_ETL.md](DOCUMENTACION_ETL.md)** | Detalles técnicos del proceso de limpieza y transformación |
-| **[📈 Dashboard](pbix/dashboard_v1.pbix)** | Archivo interactivo en Power BI (requiere Power BI Desktop) |
+| **[ INICIO.md](INICIO.md)** | **👈 Comienza aquí** - Guía rápida, cómo ejecutar, requisitos |
+| **[ DOCUMENTACION_ETL.md](DOCUMENTACION_ETL.md)** | Detalles técnicos del proceso de limpieza y transformación |
+| **[ Dashboard](pbix/dashboard_v1.pbix)** | Archivo interactivo en Power BI (requiere Power BI Desktop) |
 
 ---
 
-## ⚡ Inicio Rápido
+##  Inicio Rápido
 
 ```bash
 # 1. Clonar
@@ -32,7 +32,7 @@ cd proyecto_datos_v1
 
 ---
 
-## 📁 Contenido del Proyecto
+##  Contenido del Proyecto
 
 ```
 ├── notebooks/               # Análisis y pipeline de limpieza
@@ -49,7 +49,7 @@ cd proyecto_datos_v1
 
 ---
 
-## 🔍 Resumen del Proyecto
+##  Resumen del Proyecto
 
 **Objetivo:** Limpiar datos sucios y crear un dashboard de monitoreo de ventas
 
@@ -65,19 +65,11 @@ cd proyecto_datos_v1
 
 ---
 
-## 📖 Documentación Completa
+##  Documentación Completa
 
-👉 **Para la guía paso a paso, requisitos e instrucciones, ve a [INICIO.md](INICIO.md)**
+ **Para la guía paso a paso, requisitos e instrucciones, ve a [INICIO.md](INICIO.md)**
 
-👉 **Para detalles técnicos del ETL, ve a [DOCUMENTACION_ETL.md](DOCUMENTACION_ETL.md)**
-
----
-
-## 📝 Licencia
-
-MIT License - Ver [LICENSE](LICENSE) para detalles
+ **Para detalles técnicos del ETL, ve a [DOCUMENTACION_ETL.md](DOCUMENTACION_ETL.md)**
 
 ---
 
-**Autor:** Juaquin Carrillo  
-**Última actualización:** Junio 2026
