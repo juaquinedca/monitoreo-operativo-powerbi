@@ -1,0 +1,33 @@
+# Ambiente Virtual
+.venv/
+venv/
+env/
+ENV/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Archivos de datos procesados (opcional - descomenta si usas Git LFS)
+# data/processed/
+
+# Archivos temporales
+*.tmp
+*.temp

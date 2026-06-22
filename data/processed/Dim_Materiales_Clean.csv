@@ -1,0 +1,6 @@
+ID_Material,Nombre_Material,Categoría,Precio_Unitario,Stock_Seguridad
+MAT-101,Plancha de Acero H-20,Estructural,150.0,50
+MAT-102,Tubería PVC 2 pulgadas,Fontanería,12.5,200
+MAT-103,Cemento Portland Tipo I,Obra Gruesa,8.2,500
+MAT-104,Perno Anclaje 3/4,Fijaciones,3.1,1000
+MAT-105,Cable Cobre N°10,Eléctrico,85.0,100
